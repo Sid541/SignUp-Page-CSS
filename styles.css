@@ -1,0 +1,86 @@
+/* Global Styling */
+body {
+    margin: 0;
+    padding: 0;
+    background: #000;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Center Layout */
+main {
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+/* Header */
+header h1 {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 60px;
+    font-weight: 600;
+}
+
+/* Form Box */
+.signup-form {
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Labels */
+.signup-form label {
+    font-size: 22px;
+    font-weight: 400;
+}
+
+/* Inputs */
+.signup-form input[type="text"],
+.signup-form input[type="email"],
+.signup-form input[type="password"] {
+    background: black;
+    border: none;
+    border-bottom: 2px solid #bfbfbf;
+    padding: 10px 5px;
+    font-size: 22px;
+    outline: none;
+    color: white;
+}
+
+/* Radio group */
+.radio-group {
+    display: flex;
+    gap: 20px;
+    font-size: 18px;
+}
+
+/* Terms text */
+.terms {
+    font-size: 18px;
+}
+
+/* Button */
+button {
+    margin-top: 10px;
+    padding: 15px 0;
+    font-size: 24px;
+    background: white;
+    color: black;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+/* Footer */
+footer p {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 16px;
+    opacity: 0.7;
+}

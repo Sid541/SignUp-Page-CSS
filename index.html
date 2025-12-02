@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup Form Project</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.png">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+
+    <meta name="description" content="A simple signup form created for HTML learning project based on Figma design.">
+</head>
+
+<body>
+
+    <header>
+        <h1>Signup</h1>
+    </header>
+
+    <main>
+        <form class="signup-form">
+
+            <label>Full Name</label>
+            <input type="text" placeholder="Full Name" required>
+
+            <label>Email</label>
+            <input type="email" placeholder="Email" required>
+
+            <label>Password</label>
+            <input type="password" placeholder="Password" required>
+
+            <label>Confirm Password</label>
+            <input type="password" placeholder="Confirm Password" required>
+
+            <label>Date of Birth</label>
+            <input type="text" placeholder="dd-mm-yyyy" required>
+
+            <div class="radio-group">
+                <label><input type="radio" name="role" required> Student</label>
+                <label><input type="radio" name="role" required> Employee</label>
+            </div>
+
+            <label class="terms">
+                <input type="checkbox" required>
+                I agree to all the Terms and conditions
+            </label>
+
+            <button type="submit">Signup</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>© 2025 Signup Form Project</p>
+    </footer>
+
+</body>
+</html>
